@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+  }
+
+  body {
+    @apply bg-white text-gray-900;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  /* 시니어 친화 스타일 */
+  * {
+    /* 더 큰 터치 영역 */
+    @apply focus:outline-none focus:ring-4 focus:ring-primary-400;
+  }
+
+  button {
+    /* 최소 터치 영역: 44x44px (접근성 권장) */
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
