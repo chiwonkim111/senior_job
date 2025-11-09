@@ -21,14 +21,14 @@ function HomePage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white flex flex-col items-center justify-center p-6">
+    <div className="min-h-screen bg-blue-50 flex flex-col items-center justify-center p-6">
       <div className="max-w-2xl w-full space-y-8">
         {/* 제목 */}
         <div className="text-center">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
             시니어 일자리 찾기
           </h1>
-          <p className="text-xl text-gray-600">
+          <p className="text-xl text-gray-700">
             음성이나 텍스트로 간편하게 일자리를 찾아보세요
           </p>
         </div>
@@ -40,7 +40,7 @@ function HomePage() {
             className={`w-32 h-32 rounded-full shadow-lg transition-all duration-200 ${
               isListening
                 ? 'bg-red-500 hover:bg-red-600 animate-pulse'
-                : 'bg-primary-500 hover:bg-primary-600'
+                : 'bg-blue-500 hover:bg-blue-600'
             }`}
             aria-label="음성으로 검색하기"
           >
@@ -60,17 +60,17 @@ function HomePage() {
           </button>
         </div>
 
-        <p className="text-center text-lg text-gray-600">
+        <p className="text-center text-lg text-gray-700">
           {isListening ? '듣고 있습니다...' : '마이크를 눌러 말씀해주세요'}
         </p>
 
         {/* 구분선 */}
-        <div className="relative">
+        <div className="relative py-4">
           <div className="absolute inset-0 flex items-center">
             <div className="w-full border-t-2 border-gray-300"></div>
           </div>
           <div className="relative flex justify-center text-lg">
-            <span className="px-4 bg-white text-gray-500">또는</span>
+            <span className="px-4 bg-blue-50 text-gray-500">또는</span>
           </div>
         </div>
 
@@ -82,13 +82,13 @@ function HomePage() {
             onChange={(e) => setSearchText(e.target.value)}
             onKeyPress={(e) => e.key === 'Enter' && handleSearch()}
             placeholder="예: 경비원, 청소, 요리 등"
-            className="w-full px-6 py-4 text-xl border-2 border-gray-300 rounded-lg focus:border-primary-500 focus:ring-4 focus:ring-primary-200"
+            className="w-full px-6 py-4 text-xl border-2 border-gray-300 rounded-lg focus:border-blue-500 focus:ring-4 focus:ring-blue-200"
             aria-label="직무 검색"
           />
 
           <button
             onClick={handleSearch}
-            className="w-full py-4 text-xl font-bold text-white bg-primary-500 rounded-lg hover:bg-primary-600 shadow-lg transition-colors"
+            className="w-full py-4 text-xl font-bold text-white bg-blue-500 rounded-lg hover:bg-blue-600 shadow-lg transition-colors"
           >
             일자리 찾기
           </button>
@@ -96,7 +96,7 @@ function HomePage() {
 
         {/* 도움말 버튼 */}
         <div className="text-center">
-          <button className="text-lg text-primary-600 hover:text-primary-700 underline">
+          <button className="text-lg text-blue-600 hover:text-blue-700 underline">
             사용 방법 보기
           </button>
         </div>
